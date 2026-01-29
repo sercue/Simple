@@ -1,5 +1,5 @@
 const http = require('http');
-const hostname = '127.0.0.1'; // localhost
+const hostname = '0.0.0.0'; // Listen on all network interfaces
 const port = 3000;
 const server = http.createServer((req, res) => {
   // Set the response HTTP header with a 200 OK status and plain text content type
